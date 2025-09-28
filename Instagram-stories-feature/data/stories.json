@@ -1,0 +1,91 @@
+{
+    "users": [
+      {
+        "id": 1,
+        "name": "user1",
+        "profilePic": "https://i.pravatar.cc/60?img=1",
+        "stories": [
+          { "id": 1, "url": "assets/nature1.jpeg" },
+          { "id": 2, "url": "assets/nature2.jpeg" }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "user2",
+        "profilePic": "https://i.pravatar.cc/60?img=2",
+        "stories": [
+          { "id": 1, "url": "assets/nature3.jpeg" },
+          { "id": 2, "url": "assets/nature4.jpeg" },
+          { "id": 3, "url": "assets/nature5.jpeg" }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "user3",
+        "profilePic": "https://i.pravatar.cc/60?img=3",
+        "stories": [
+          { "id": 1, "url": "assets/nature1.jpeg" },
+          { "id": 2, "url": "assets/nature2.jpeg" }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "user4",
+        "profilePic": "https://i.pravatar.cc/60?img=4",
+        "stories": [
+          { "id": 1, "url": "assets/nature3.jpeg" },
+          { "id": 2, "url": "assets/nature4.jpeg" },
+          { "id": 3, "url": "assets/nature5.jpeg" }
+        ]
+      },
+      {
+        "id": 5,
+        "name": "user5",
+        "profilePic": "https://i.pravatar.cc/60?img=5",
+        "stories": [
+          { "id": 1, "url": "assets/nature3.jpeg" },
+          { "id": 2, "url": "assets/nature4.jpeg" },
+          { "id": 3, "url": "assets/nature5.jpeg" }
+        ]
+      },
+      {
+        "id": 6,
+        "name": "user6",
+        "profilePic": "https://i.pravatar.cc/60?img=6",
+        "stories": [
+          { "id": 1, "url": "assets/nature3.jpeg" },
+          { "id": 2, "url": "assets/nature4.jpeg" }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "user7",
+        "profilePic": "https://i.pravatar.cc/60?img=7",
+        "stories": [
+          { "id": 1, "url": "assets/nature4.jpeg" },
+          { "id": 2, "url": "assets/nature5.jpeg" }
+        ]
+      },
+      {
+        "id": 8,
+        "name": "user8",
+        "profilePic": "https://i.pravatar.cc/60?img=8",
+        "stories": [
+          { "id": 1, "url": "assets/nature3.jpeg" },
+          { "id": 2, "url": "assets/nature4.jpeg" },
+          { "id": 3, "url": "assets/nature5.jpeg" }
+        ]
+      },
+      {
+        "id": 9,
+        "name": "user",
+        "profilePic": "https://i.pravatar.cc/60?img=9",
+        "stories": [
+          { "id": 1, "url": "assets/nature1.jpeg" },
+          { "id": 2, "url": "assets/nature2.jpeg" }
+        ]
+      }
+    ]
+  }
+  
+  

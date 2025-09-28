@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instagram Stories Clone</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="stories-bar" id="storiesBar"></div>
+    <div id="storyViewer" class="story-viewer hidden">
+      <div class="story-container">
+        <div id="progressBarsContainer" class="progress-bars-container"></div>
+        <img id="storyImage" class="story-image" />
+        <div id="loader" class="loader hidden">Loading...</div>
+        <div id="prevStory" class="story-left"></div>
+        <div id="nextStory" class="story-right"></div>
+        <button id="closeStory" class="close-story">X</button>
+      </div>
+    </div>
+
+    <script src="/app/app.js"></script>
+  </body>
+</html>
